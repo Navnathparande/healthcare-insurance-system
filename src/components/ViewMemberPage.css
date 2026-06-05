@@ -1,0 +1,59 @@
+/* ViewMemberPage.css */
+
+.title {
+    text-align: center;
+    margin: 20px 0;
+  }
+  
+  .grid-container {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+    grid-gap: 20px;
+    padding: 20px;
+  }
+  
+  .grid-card {
+    border: 1px solid #ccc;
+    border-radius: 8px;
+    padding: 20px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    position: relative;
+  }
+  
+  .grid-card h3 {
+    margin-top: 0;
+  }
+  
+  .grid-card .policy-details {
+    margin-top: 20px;
+  }
+  
+  .button-group {
+    margin-top: 20px;
+  }
+  
+  .remove-btn, .payment-btn, .back-btn {
+    background-color: #d9534f;
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 5px;
+    cursor: pointer;
+    margin-right: 10px;
+  }
+  
+  .payment-btn {
+    background-color: #5cb85c;
+  }
+  
+  .back-button {
+    display: flex;
+    justify-content: center;
+    margin-top: 20px;
+  }
+  
+  .back-btn {
+    background-color: #007bff;
+    color: white;
+  }
+  

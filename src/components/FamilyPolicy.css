@@ -1,0 +1,97 @@
+/* Ensure the Navbar has some space at the bottom */
+nav {
+  margin-bottom: 20px; /* Adjust this value as needed */
+}
+
+.family-form-container {
+  max-width: 600px;
+  margin: 0 auto;
+  padding: 20px;
+  background-color: #f9f9f9;
+  border-radius: 8px;
+  box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+  margin-top: 80px; /* Add top margin to position it below the navbar */
+}
+
+.family-form-container h2 {
+  text-align: center;
+  margin-bottom: 20px;
+}
+
+.form-group {
+  margin-bottom: 15px;
+}
+
+.form-control {
+  width: 100%;
+  padding: 8px;
+  margin-top: 5px;
+  border-radius: 4px;
+  border: 1px solid #ccc;
+}
+
+.family-btn-primary,
+.family-btn-secondary {
+  background-color: #007bff;
+  color: white;
+  border: none;
+  padding: 10px 20px;
+  border-radius: 5px;
+  cursor: pointer;
+  margin-right: 10px;
+}
+
+.family-btn-secondary {
+  background-color: #6c757d;
+}
+
+.family-btn-primary:hover,
+.family-btn-secondary:hover {
+  opacity: 0.9;
+}
+
+.policy-details {
+  margin-top: 20px;
+}
+
+.policy-details h2 {
+  text-align: center;
+  margin-bottom: 10px;
+}
+
+.policy-details table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 14px; /* Reduce the font size for compactness */
+}
+
+.policy-details td {
+  padding: 4px; /* Reduce padding */
+  border: 1px solid #ccc;
+}
+
+.policy-details tr:nth-child(even) {
+  background-color: #f2f2f2;
+}
+
+.policy-details tr:hover {
+  background-color: #ddd;
+}
+
+/* FamilyPolicy.css */
+.family-btn-secondary {
+  background-color: red; /* Default background color */
+  color: white;             /* Default text color */
+  border: none;             /* Remove border */
+  padding: 10px 20px;       /* Padding for the button */
+  margin: 10px;             /* Margin for spacing */
+  border-radius: 5px;       /* Rounded corners */
+  cursor: pointer;          /* Pointer cursor on hover */
+  font-size: 16px;          /* Font size */
+  transition: background-color 0.3s ease; /* Smooth transition for hover effect */
+}
+
+.family-btn-secondary:hover {
+  background-color: green; /* Hover background color */
+  color: #f8f9fa;            /* Hover text color */
+}
